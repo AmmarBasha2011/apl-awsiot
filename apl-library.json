@@ -1,0 +1,20 @@
+{
+  "name": "awsiot",
+  "package": "awsiotsdk",
+  "version": "1.0.0",
+  "title": "مكتبة awsiot للغة APL",
+  "description": "مكتبة awsiot للغة APL. كلمات عربية للغة APL تلف حزمة awsiot.",
+  "entry": "awsiot_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "awsiotsdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "awsiot"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-awsiot"
+}
